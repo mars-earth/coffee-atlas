@@ -34,7 +34,7 @@ https://mars-earth.github.io/coffee-atlas/#top
 This project was created as a portfolio piece to demonstrate UI/UX design skills and frontend development abilities.
 
 ## 👨‍💻 Author
-Created by mars-earth.
+Created by "mars-earth".
 
 ## 📄 License
 This project is for portfolio/demo purposes.
